@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marko Šterk</title>
+  <meta name="description" content="Marko Šterk, application developer at IZUM, assistant professor at Alma Mater Europaea University, and physicist researching intercellular communication in the islets of Langerhans.">
+  <meta property="og:title" content="Marko Šterk">
+  <meta property="og:description" content="Physicist and web developer: cell networks, web frameworks and scientific software.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="projects.js" defer></script>
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#cv">CV</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="intro">
+      <div>
+        <img class="portrait" src="portrait.jpg" width="160" height="160" alt="Portrait of Marko Šterk">
+        <h1>Marko Šterk</h1>
+        <p class="lead">Application developer, physicist and assistant professor in Slovenia.</p>
+        <p class="about">I develop applications at the Institute of Information Science (IZUM) in Maribor and teach biomechanics at Alma Mater Europaea University. With the Institute of Physiology at the University of Maribor, I study how calcium waves spread through the beta cells of the islets of Langerhans. I also build open-source web frameworks.</p>
+        <div class="actions">
+          <a class="btn main" href="#projects">See projects</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <figure>
+        <svg id="islet" viewBox="-300 -300 600 600" role="img" aria-label="Drawing of an islet of Langerhans as a cluster of cells, with a calcium wave passing through it"></svg>
+      </figure>
+    </div>
+  </header>
+
+  <main>
+    <section class="band" id="projects">
+      <h2>Projects</h2>
+      <ul class="projects"></ul>
+      <noscript><p>The project list needs JavaScript. My code is also <a href="https://github.com/MarkoSterk">on GitHub</a>.</p></noscript>
+    </section>
+
+    <section class="band cv" id="cv">
+      <div class="head">
+        <h2>Curriculum vitae</h2>
+        <button class="btn" id="print" type="button">Print or save as PDF</button>
+      </div>
+      <dl>
+        <dt>October 2023 to present</dt>
+        <dd>
+          <h3>Application Developer</h3>
+          <p>Institute of Information Science (IZUM), Maribor. Full time.</p>
+        </dd>
+        <dt>2021 to present</dt>
+        <dd>
+          <h3>Assistant Professor</h3>
+          <p>Alma Mater Europaea University, Maribor. Part time, teaching biomechanics.</p>
+        </dd>
+        <dt>Since 2018</dt>
+        <dd>
+          <h3>Researcher</h3>
+          <p>Institute of Physiology, University of Maribor. Now an external collaborator on contract.</p>
+        </dd>
+        <dt>2018 to 2024</dt>
+        <dd>
+          <h3>PhD in Physics</h3>
+          <p>Faculty of Natural Sciences and Mathematics, University of Maribor. Thesis defended in April 2024.</p>
+        </dd>
+        <dt>2013 to 2018</dt>
+        <dd>
+          <h3>MSc in Physics</h3>
+          <p>Department of Physics, University of Maribor</p>
+        </dd>
+        <dt>Research</dt>
+        <dd>Intercellular communication, calcium waves, network analysis of multicellular activity, computational modelling</dd>
+        <dt>Development</dt>
+        <dd>Python, TypeScript, JavaScript, web frameworks, REST APIs, data analysis</dd>
+      </dl>
+    </section>
+
+    <section class="band" id="publications">
+      <h2>Publications</h2>
+      <ol class="pubs">
+        <li>
+          <span>2025</span>
+          <div>
+            <a href="https://doi.org/10.1167/iovs.66.14.39">Gap Junctional Versus Paracrine Signaling in the Human Lens Epithelium: Analysis Based on Multicellular Ca²⁺ Imaging and Computational Modeling</a>
+            <p><b>Marko Šterk</b>, Elena Thaler, Aleš Fajmut, Marko Hawlina, Marko Gosak, Sofija Andjelic. <i>Investigative Ophthalmology &amp; Visual Science</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2025</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.bpj.2025.07.043">Spatially bound functional heterogeneity drives modular organization in β-cell networks</a>
+            <p>Maja Duh, <b>Marko Šterk</b>, Lidija Križančić Bombek, Patrick E. MacDonald, Andraž Stožer, Marko Gosak. <i>Biophysical Journal</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2024</span>
+          <div>
+            <a href="https://doi.org/10.1371/journal.pcbi.1012130">Network representation of multicellular activity in pancreatic islets: Technical considerations for functional connectivity analysis</a>
+            <p><b>Marko Šterk</b>, Yaowen Zhang, Viljem Pohorec, Eva Paradiž Leitgeb, Jurij Dolenšek, Richard K. P. Benninger, Andraž Stožer, Vira Kravets, Marko Gosak. <i>PLOS Computational Biology</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2023</span>
+          <div>
+            <a href="https://doi.org/10.1103/physreve.108.054409">Both electrical and metabolic coupling shape the collective multimodal activity and functional connectivity patterns in beta cell collectives: A computational model perspective</a>
+            <p><b>Marko Šterk</b>, Uroš Barać, Andraž Stožer, Marko Gosak. <i>Physical Review E</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2023</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.bpj.2023.01.039">Functional characteristics of hub and wave-initiator cells in β cell networks</a>
+            <p><b>Marko Šterk</b>, Jurij Dolenšek, Maša Skelin Klemen, Lidija Križančić Bombek, Eva Paradiž Leitgeb, Jasmina Kerčmar, Matjaž Perc, Marjan Slak Rupnik, Andraž Stožer, Marko Gosak. <i>Biophysical Journal</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2022</span>
+          <div>
+            <a href="https://doi.org/10.3389/fendo.2022.922640">From Isles of Königsberg to Islets of Langerhans: Examining the Function of the Endocrine Pancreas Through Network Science</a>
+            <p>Andraž Stožer, <b>Marko Šterk</b>, Eva Paradiž Leitgeb, Rene Markovič, Maša Skelin Klemen, Cara E. Ellis, Lidija Križančić Bombek, Jurij Dolenšek, Patrick E. MacDonald, Marko Gosak. <i>Frontiers in Endocrinology</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2021</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.rinp.2021.104433">Socio-demographic and health factors drive the epidemic progression and should guide vaccination strategies for best COVID-19 containment</a>
+            <p>Rene Markovič, <b>Marko Šterk</b>, Marko Marhl, Matjaž Perc, Marko Gosak. <i>Results in Physics</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2021</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.compbiolchem.2021.107449">Flexibility of enzymatic transitions as a hallmark of optimized enzyme steady-state kinetics and thermodynamics</a>
+            <p><b>Marko Šterk</b>, Rene Markovič, Marko Marhl, Aleš Fajmut, Andrej Dobovišek. <i>Computational Biology and Chemistry</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2021</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.compbiolchem.2021.107572">Response to “Comments on the paper ‘Flexibility of enzymatic transitions as a hallmark of optimized enzyme steady-state kinetics and thermodynamics’”</a>
+            <p><b>Marko Šterk</b>, Rene Markovič, Marko Marhl, Aleš Fajmut, Andrej Dobovišek. <i>Computational Biology and Chemistry</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2021</span>
+          <div>
+            <a href="https://doi.org/10.1371/journal.pcbi.1009002">NMDA receptor inhibition increases, synchronizes, and stabilizes the collective pancreatic beta cell activity: Insights through multilayer network analysis</a>
+            <p><b>Marko Šterk</b>, Lidija Križančić Bombek, Maša Skelin Klemen, Marjan Slak Rupnik, Marko Marhl, Andraž Stožer, Marko Gosak. <i>PLOS Computational Biology</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2021</span>
+          <div>
+            <a href="https://doi.org/10.1016/j.cnsns.2020.105495">Assessing the origin and velocity of Ca2+ waves in three-dimensional tissue: Insights from a mathematical model and confocal imaging in mouse pancreas tissue slices</a>
+            <p><b>Marko Šterk</b>, Jurij Dolenšek, Lidija Križančić Bombek, Rene Markovič, Darko Zakelšek, Matjaž Perc, Viljem Pohorec, Andraž Stožer, Marko Gosak. <i>Communications in Nonlinear Science and Numerical Simulation</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2020</span>
+          <div>
+            <a href="https://doi.org/10.1684/epd.2020.1203">The brain as a complex network: assessment of EEG‐based functional connectivity patterns in patients with childhood absence epilepsy</a>
+            <p>Eva Paradiž Leitgeb, <b>Marko Šterk</b>, Timotej Petrijan, Peter Gradišnik, Marko Gosak. <i>Epileptic Disorders</i></p>
+          </div>
+        </li>
+        <li>
+          <span>2018</span>
+          <div>
+            <a href="https://doi.org/10.1119/1.5044654">Teaching of the harmonic oscillator damped by a constant force: The use of analogy and experiments</a>
+            <p>R. Hauko, D. Andreevski, D. Paul, <b>M. Šterk</b>, R. Repnik. <i>American Journal of Physics</i></p>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="band contact" id="contact">
+    <h2>Contact</h2>
+    <p>I'm glad to hear about academic collaboration, especially on calcium waves and cell networks, and about software development.</p>
+    <p style="margin-top:20px"><a class="mail" href="mailto:marko_sterk@hotmail.com">marko_sterk@hotmail.com</a></p>
+    <ul>
+      <li><a href="https://github.com/MarkoSterk">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/marko-sterk/">LinkedIn</a></li>
+      <li><a href="https://orcid.org/0000-0003-2627-6446">ORCID</a></li>
+    </ul>
+  </footer>
+</body>
+</html>
